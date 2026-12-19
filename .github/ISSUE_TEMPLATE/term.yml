@@ -1,0 +1,26 @@
+name: پیشنهاد واژه
+description: Add a Persian domain term
+title: "[Term]: "
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: حوزه تخصصی
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: واژه اصلی
+    validations:
+      required: true
+  - type: textarea
+    id: variants
+    attributes:
+      label: تلفظ، معادل و نمونه جمله
+  - type: textarea
+    id: source
+    attributes:
+      label: منبع و مجوز انتشار
+    validations:
+      required: true
