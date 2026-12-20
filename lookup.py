@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 import unicodedata
 
-from validate import validate
+from validate import iter_entries
 
 _PERSIAN = str.maketrans({"ي": "ی", "ى": "ی", "ك": "ک", "\u200c": " "})
 
@@ -38,18 +38,11 @@ class Lexicon:
 
     @classmethod
     def from_directory(cls, root):
-        root = Path(root)
-        validate(root)
-        terms = []
-        for file in sorted(root.rglob("*.jsonl")):
-            with file.open(encoding="utf-8") as stream:
-                for line in stream:
-                    if line.strip():
-                        row = json.loads(line)
-                        terms.append(Term(row["id"], row["domain"], row["canonical"],
-                                          tuple(row["aliases"]), row["source"],
-                                          row["review_status"]))
-        return cls(terms)
+        return cls(
+            Term(row["id"], row["domain"], row["canonical"], tuple(row["aliases"]),
+                 row["source"], row["review_status"])
+            for row in iter_entries(root)
+        )
 
     def lookup(self, query, *, domain=None, include_pending=False):
         key = normalize(query)

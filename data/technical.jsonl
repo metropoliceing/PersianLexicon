@@ -1,0 +1,120 @@
+{"id":"technical-concrete-0001","domain":"technical.concrete","canonical":"اسلامپ","aliases":["slump"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0002","domain":"technical.concrete","canonical":"مقاومت فشاری","aliases":["compressive strength"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0003","domain":"technical.concrete","canonical":"مقاومت کششی","aliases":["tensile strength"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0004","domain":"technical.concrete","canonical":"عمل‌آوری","aliases":["curing"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0005","domain":"technical.concrete","canonical":"نسبت آب به سیمان","aliases":["water-cement ratio"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0006","domain":"technical.concrete","canonical":"سنگدانه","aliases":["aggregate"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0007","domain":"technical.concrete","canonical":"روان‌کننده","aliases":["plasticizer"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0008","domain":"technical.concrete","canonical":"دیرگیر","aliases":["retarder"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0009","domain":"technical.concrete","canonical":"زودگیر","aliases":["accelerator"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0010","domain":"technical.concrete","canonical":"مغزه‌گیری","aliases":["core drilling"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0011","domain":"technical.concrete","canonical":"بتن خودتراکم","aliases":["self-compacting concrete","SCC"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0012","domain":"technical.concrete","canonical":"میلگرد","aliases":["rebar"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0013","domain":"technical.concrete","canonical":"پوشش بتن","aliases":["concrete cover"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0014","domain":"technical.concrete","canonical":"خزش","aliases":["creep"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-concrete-0015","domain":"technical.concrete","canonical":"جمع‌شدگی","aliases":["shrinkage"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0001","domain":"technical.electrical","canonical":"توان اکتیو","aliases":["active power"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0002","domain":"technical.electrical","canonical":"توان راکتیو","aliases":["reactive power"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0003","domain":"technical.electrical","canonical":"توان ظاهری","aliases":["apparent power"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0004","domain":"technical.electrical","canonical":"ضریب توان","aliases":["power factor"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0005","domain":"technical.electrical","canonical":"اتصال کوتاه","aliases":["short circuit"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0006","domain":"technical.electrical","canonical":"افت ولتاژ","aliases":["voltage drop"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0007","domain":"technical.electrical","canonical":"جریان نامی","aliases":["rated current"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0008","domain":"technical.electrical","canonical":"ترانسفورماتور","aliases":["transformer"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0009","domain":"technical.electrical","canonical":"کلید حفاظتی","aliases":["protective switch"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0010","domain":"technical.electrical","canonical":"ارت","aliases":["earthing"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0011","domain":"technical.electrical","canonical":"اینورتر","aliases":["inverter"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0012","domain":"technical.electrical","canonical":"باتری","aliases":["battery"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0013","domain":"technical.electrical","canonical":"فرکانس","aliases":["frequency"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0014","domain":"technical.electrical","canonical":"تابش خورشیدی","aliases":["solar irradiance"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-electrical-0015","domain":"technical.electrical","canonical":"زاویه نصب","aliases":["installation angle"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0001","domain":"technical.finance","canonical":"بدهکار","aliases":["debtor"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0002","domain":"technical.finance","canonical":"بستانکار","aliases":["creditor"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0003","domain":"technical.finance","canonical":"ترازنامه","aliases":["balance sheet"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0004","domain":"technical.finance","canonical":"صورت سود و زیان","aliases":["income statement"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0005","domain":"technical.finance","canonical":"جریان نقدی","aliases":["cash flow"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0006","domain":"technical.finance","canonical":"استهلاک","aliases":["depreciation"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0007","domain":"technical.finance","canonical":"دارایی جاری","aliases":["current assets"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0008","domain":"technical.finance","canonical":"بدهی جاری","aliases":["current liabilities"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0009","domain":"technical.finance","canonical":"سرمایه در گردش","aliases":["working capital"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0010","domain":"technical.finance","canonical":"سود ناخالص","aliases":["gross profit"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0011","domain":"technical.finance","canonical":"سود خالص","aliases":["net profit"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0012","domain":"technical.finance","canonical":"مالیات","aliases":["tax"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0013","domain":"technical.finance","canonical":"ارزش افزوده","aliases":["value added"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0014","domain":"technical.finance","canonical":"صورت‌وضعیت","aliases":["payment statement"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0015","domain":"technical.finance","canonical":"تعدیل","aliases":["price adjustment"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0016","domain":"technical.finance","canonical":"ضمانت‌نامه","aliases":["guarantee"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0017","domain":"technical.finance","canonical":"پیش‌پرداخت","aliases":["advance payment"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0018","domain":"technical.finance","canonical":"کسور","aliases":["deductions"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0019","domain":"technical.finance","canonical":"مطالبات","aliases":["receivables"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-finance-0020","domain":"technical.finance","canonical":"مفاصاحساب","aliases":["clearance certificate"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0001","domain":"technical.geotechnical","canonical":"حد روانی","aliases":["liquid limit","LL"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0002","domain":"technical.geotechnical","canonical":"حد خمیری","aliases":["plastic limit","PL"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0003","domain":"technical.geotechnical","canonical":"شاخص خمیری","aliases":["plasticity index","PI"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0004","domain":"technical.geotechnical","canonical":"دانه‌بندی","aliases":["gradation"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0005","domain":"technical.geotechnical","canonical":"هیدرومتر","aliases":["hydrometer"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0006","domain":"technical.geotechnical","canonical":"تحکیم","aliases":["consolidation"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0007","domain":"technical.geotechnical","canonical":"نشست","aliases":["settlement"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0008","domain":"technical.geotechnical","canonical":"نفوذپذیری","aliases":["permeability"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0009","domain":"technical.geotechnical","canonical":"برش مستقیم","aliases":["direct shear"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0010","domain":"technical.geotechnical","canonical":"سه‌محوری","aliases":["triaxial"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0011","domain":"technical.geotechnical","canonical":"تراکم","aliases":["compaction"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0012","domain":"technical.geotechnical","canonical":"رطوبت بهینه","aliases":["optimum moisture content","OMC"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0013","domain":"technical.geotechnical","canonical":"وزن مخصوص","aliases":["unit weight"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0014","domain":"technical.geotechnical","canonical":"ظرفیت باربری","aliases":["bearing capacity"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0015","domain":"technical.geotechnical","canonical":"تنش مؤثر","aliases":["effective stress"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0016","domain":"technical.geotechnical","canonical":"فشار آب منفذی","aliases":["pore water pressure"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0017","domain":"technical.geotechnical","canonical":"خاک دستی","aliases":["fill soil"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0018","domain":"technical.geotechnical","canonical":"خاک چسبنده","aliases":["cohesive soil"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0019","domain":"technical.geotechnical","canonical":"ماسه","aliases":["sand"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-geotechnical-0020","domain":"technical.geotechnical","canonical":"سیلت","aliases":["silt"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0001","domain":"technical.mechanical","canonical":"دبی حجمی","aliases":["volumetric flow rate"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0002","domain":"technical.mechanical","canonical":"دبی جرمی","aliases":["mass flow rate"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0003","domain":"technical.mechanical","canonical":"افت فشار","aliases":["pressure drop"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0004","domain":"technical.mechanical","canonical":"عدد رینولدز","aliases":["Reynolds number"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0005","domain":"technical.mechanical","canonical":"ویسکوزیته","aliases":["viscosity"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0006","domain":"technical.mechanical","canonical":"کاویتاسیون","aliases":["cavitation"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0007","domain":"technical.mechanical","canonical":"هد پمپ","aliases":["pump head"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0008","domain":"technical.mechanical","canonical":"مبدل حرارتی","aliases":["heat exchanger"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0009","domain":"technical.mechanical","canonical":"انتقال حرارت","aliases":["heat transfer"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0010","domain":"technical.mechanical","canonical":"فشار مطلق","aliases":["absolute pressure"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0011","domain":"technical.mechanical","canonical":"فشار نسبی","aliases":["gauge pressure"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0012","domain":"technical.mechanical","canonical":"شیر اطمینان","aliases":["safety valve"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0013","domain":"technical.mechanical","canonical":"لوله‌کشی","aliases":["piping"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0014","domain":"technical.mechanical","canonical":"ضریب اصطکاک","aliases":["friction factor"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-mechanical-0015","domain":"technical.mechanical","canonical":"جریان آشفته","aliases":["turbulent flow"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0001","domain":"technical.network","canonical":"مسیریاب","aliases":["router"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0002","domain":"technical.network","canonical":"سوئیچ","aliases":["switch"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0003","domain":"technical.network","canonical":"دیوار آتش","aliases":["firewall"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0004","domain":"technical.network","canonical":"دروازه پیش‌فرض","aliases":["default gateway"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0005","domain":"technical.network","canonical":"زیرشبکه","aliases":["subnet"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0006","domain":"technical.network","canonical":"پهنای باند","aliases":["bandwidth"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0007","domain":"technical.network","canonical":"تأخیر","aliases":["latency"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0008","domain":"technical.network","canonical":"بسته داده","aliases":["data packet"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0009","domain":"technical.network","canonical":"مسیریابی","aliases":["routing"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0010","domain":"technical.network","canonical":"تونل","aliases":["tunnel"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0011","domain":"technical.network","canonical":"گواهی دیجیتال","aliases":["digital certificate"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0012","domain":"technical.network","canonical":"رمزنگاری","aliases":["encryption"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0013","domain":"technical.network","canonical":"احراز هویت","aliases":["authentication"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0014","domain":"technical.network","canonical":"توازن بار","aliases":["load balancing"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0015","domain":"technical.network","canonical":"پشتیبان‌گیری","aliases":["backup"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0016","domain":"technical.network","canonical":"بازیابی","aliases":["recovery"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0017","domain":"technical.network","canonical":"میزبان","aliases":["host"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0018","domain":"technical.network","canonical":"ماشین مجازی","aliases":["virtual machine","VM"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0019","domain":"technical.network","canonical":"کانتینر","aliases":["container"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-network-0020","domain":"technical.network","canonical":"ذخیره‌ساز","aliases":["storage device"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0001","domain":"technical.project","canonical":"مسیر بحرانی","aliases":["critical path"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0002","domain":"technical.project","canonical":"ساختار شکست کار","aliases":["work breakdown structure","WBS"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0003","domain":"technical.project","canonical":"برنامه زمان‌بندی","aliases":["project schedule"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0004","domain":"technical.project","canonical":"پیشرفت فیزیکی","aliases":["physical progress"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0005","domain":"technical.project","canonical":"پیشرفت مالی","aliases":["financial progress"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0006","domain":"technical.project","canonical":"متره","aliases":["quantity takeoff"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0007","domain":"technical.project","canonical":"برآورد","aliases":["estimate"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0008","domain":"technical.project","canonical":"آنالیز بها","aliases":["price analysis"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0009","domain":"technical.project","canonical":"مناقصه","aliases":["tender"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0010","domain":"technical.project","canonical":"پیمانکار","aliases":["contractor"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0011","domain":"technical.project","canonical":"کارفرما","aliases":["client"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0012","domain":"technical.project","canonical":"مشاور","aliases":["consultant"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0013","domain":"technical.project","canonical":"تحویل موقت","aliases":["provisional acceptance"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0014","domain":"technical.project","canonical":"تحویل قطعی","aliases":["final acceptance"],"source":"original_curated_seed","review_status":"pending"}
+{"id":"technical-project-0015","domain":"technical.project","canonical":"دستور کار","aliases":["work instruction"],"source":"original_curated_seed","review_status":"pending"}

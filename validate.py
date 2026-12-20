@@ -1,24 +1,47 @@
-import json, sys
+"""Validate dictionary files and stream the exact records checked."""
+import json
 from pathlib import Path
-def validate(root):
+import sys
+
+
+def iter_entries(root):
     seen = set()
-    count = 0
     files = sorted(Path(root).rglob("*.jsonl"))
     if not files:
         raise ValueError("No JSONL files")
     for file in files:
-        for i,line in enumerate(file.read_text(encoding="utf-8").splitlines(),1):
-            if not line.strip(): continue
-            x=json.loads(line)
-            for key in ("id","domain","canonical","source","review_status"):
-                if not isinstance(x.get(key),str) or not x[key].strip():
-                    raise ValueError(f"{file}:{i}: invalid {key}")
-            if x["id"] in seen: raise ValueError("Duplicate ID: "+x["id"])
-            seen.add(x["id"])
-            if not isinstance(x.get("aliases"),list) or any(not isinstance(a,str) or not a.strip() for a in x["aliases"]):
-                raise ValueError("Invalid aliases")
-            if x["review_status"] not in ("pending","approved"): raise ValueError("Invalid status")
-            count+=1
-    return count
-if __name__=="__main__":
+        with file.open(encoding="utf-8") as stream:
+            for number, line in enumerate(stream, 1):
+                if not line.strip():
+                    continue
+                where = f"{file}:{number}"
+                try:
+                    row = json.loads(line)
+                except json.JSONDecodeError as exc:
+                    raise ValueError(f"{where}: {exc.msg}") from exc
+                if not isinstance(row, dict):
+                    raise ValueError(f"{where}: expected object")
+                for key in ("id", "domain", "canonical", "source", "review_status"):
+                    if not isinstance(row.get(key), str) or not row[key].strip():
+                        raise ValueError(f"{where}: invalid {key}")
+                if row["id"] in seen:
+                    raise ValueError(f"{where}: duplicate ID {row['id']}")
+                seen.add(row["id"])
+                aliases = row.get("aliases")
+                if not isinstance(aliases, list) or any(
+                    not isinstance(a, str) or not a.strip() for a in aliases
+                ):
+                    raise ValueError(f"{where}: invalid aliases")
+                if row["review_status"] not in ("pending", "approved"):
+                    raise ValueError(f"{where}: invalid status")
+                yield row
+    if not seen:
+        raise ValueError("No entries")
+
+
+def validate(root):
+    return sum(1 for _ in iter_entries(root))
+
+
+if __name__ == "__main__":
     print(f"Validated {validate(sys.argv[1] if len(sys.argv)>1 else 'data')} entries")
