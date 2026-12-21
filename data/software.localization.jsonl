@@ -1,0 +1,20 @@
+{"id":"fa-software-localization-0001","domain":"software.localization","canonical":"زبان رابط کاربری","aliases":["interface language","زبان برنامه"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0002","domain":"software.localization","canonical":"جهت نوشتار","aliases":["text direction","جهت متن"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0003","domain":"software.localization","canonical":"راست به چپ","aliases":["right to left","RTL","آر تی ال"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0004","domain":"software.localization","canonical":"چپ به راست","aliases":["left to right","LTR","ال تی آر"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0005","domain":"software.localization","canonical":"متن دوجهته","aliases":["bidirectional text","متن دوسویه"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0006","domain":"software.localization","canonical":"تراز راست","aliases":["right alignment","راست‌چین"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0007","domain":"software.localization","canonical":"تراز چپ","aliases":["left alignment","چپ‌چین"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0008","domain":"software.localization","canonical":"تراز وسط","aliases":["center alignment","وسط‌چین"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0009","domain":"software.localization","canonical":"نیم‌فاصله","aliases":["zero width non-joiner","ZWNJ","فاصله مجازی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0010","domain":"software.localization","canonical":"فاصله نشکن","aliases":["nonbreaking space","NBSP"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0011","domain":"software.localization","canonical":"ارقام فارسی","aliases":["Persian digits","عددهای فارسی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0012","domain":"software.localization","canonical":"ارقام لاتین","aliases":["Latin digits","اعداد انگلیسی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0013","domain":"software.localization","canonical":"جداکننده هزارگان","aliases":["thousands separator"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0014","domain":"software.localization","canonical":"جداکننده اعشار","aliases":["decimal separator","علامت اعشار"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0015","domain":"software.localization","canonical":"تقویم هجری شمسی","aliases":["Solar Hijri calendar","تقویم شمسی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0016","domain":"software.localization","canonical":"تقویم میلادی","aliases":["Gregorian calendar"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0017","domain":"software.localization","canonical":"تاریخ شمسی","aliases":["Solar Hijri date"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0018","domain":"software.localization","canonical":"تاریخ میلادی","aliases":["Gregorian date"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0019","domain":"software.localization","canonical":"قالب نمایش تاریخ","aliases":["date format","فرمت تاریخ"],"source":"original","review_status":"pending"}
+{"id":"fa-software-localization-0020","domain":"software.localization","canonical":"قلم جایگزین","aliases":["fallback font","فونت جایگزین"],"source":"original","review_status":"pending"}

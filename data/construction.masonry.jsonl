@@ -1,0 +1,20 @@
+{"id":"fa-construction-masonry-0001","domain":"construction.masonry","canonical":"دیوارچینی","aliases":["wall construction","دیوارکشی"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0002","domain":"construction.masonry","canonical":"تیغه‌چینی","aliases":["partition wall construction"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0003","domain":"construction.masonry","canonical":"دیوار باربر","aliases":["load-bearing wall"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0004","domain":"construction.masonry","canonical":"دیوار غیرباربر","aliases":["non-load-bearing wall"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0005","domain":"construction.masonry","canonical":"دیوار پیرامونی","aliases":["perimeter wall"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0006","domain":"construction.masonry","canonical":"دیوار دوجداره","aliases":["double-leaf wall"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0007","domain":"construction.masonry","canonical":"آجر فشاری","aliases":["pressed brick"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0008","domain":"construction.masonry","canonical":"آجر سفال سوراخ‌دار","aliases":["perforated clay brick"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0009","domain":"construction.masonry","canonical":"آجر نما","aliases":["facing brick"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0010","domain":"construction.masonry","canonical":"بلوک سیمانی","aliases":["concrete masonry block"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0011","domain":"construction.masonry","canonical":"بلوک سبک","aliases":["lightweight block"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0012","domain":"construction.masonry","canonical":"بلوک بتن هوادار اتوکلاوشده","aliases":["autoclaved aerated concrete block","بلوک ای ای سی","AAC block"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0013","domain":"construction.masonry","canonical":"ملات ماسه سیمان","aliases":["sand cement mortar"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0014","domain":"construction.masonry","canonical":"بند افقی","aliases":["bed joint"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0015","domain":"construction.masonry","canonical":"بند قائم","aliases":["vertical joint","بند عمودی"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0016","domain":"construction.masonry","canonical":"بندکشی","aliases":["pointing"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0017","domain":"construction.masonry","canonical":"رج آجر","aliases":["brick course"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0018","domain":"construction.masonry","canonical":"نعل درگاه","aliases":["lintel"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0019","domain":"construction.masonry","canonical":"شاقول دیوار","aliases":["wall plumb"],"source":"original","review_status":"pending"}
+{"id":"fa-construction-masonry-0020","domain":"construction.masonry","canonical":"ضخامت دیوار","aliases":["wall thickness"],"source":"original","review_status":"pending"}

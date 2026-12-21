@@ -1,0 +1,20 @@
+{"id":"fa-commerce-catalog-0001","domain":"commerce.catalog","canonical":"شناسنامه کالا","aliases":["product record","پرونده کالا"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0002","domain":"commerce.catalog","canonical":"شناسه کالا","aliases":["product identifier","کد کالا"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0003","domain":"commerce.catalog","canonical":"کد نگهداری موجودی","aliases":["stock keeping unit","SKU","اس کی یو"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0004","domain":"commerce.catalog","canonical":"بارکد کالا","aliases":["product barcode"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0005","domain":"commerce.catalog","canonical":"شماره سریال کالا","aliases":["product serial number","سریال کالا"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0006","domain":"commerce.catalog","canonical":"مدل کالا","aliases":["product model"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0007","domain":"commerce.catalog","canonical":"نام تجاری","aliases":["brand name","نام برند"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0008","domain":"commerce.catalog","canonical":"گروه کالا","aliases":["product group"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0009","domain":"commerce.catalog","canonical":"زیرگروه کالا","aliases":["product subgroup"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0010","domain":"commerce.catalog","canonical":"ویژگی کالا","aliases":["product attribute","مشخصه کالا"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0011","domain":"commerce.catalog","canonical":"تنوع رنگ","aliases":["color variants","رنگ‌بندی"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0012","domain":"commerce.catalog","canonical":"تنوع اندازه","aliases":["size variants","سایزبندی"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0013","domain":"commerce.catalog","canonical":"واحد فروش","aliases":["sales unit"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0014","domain":"commerce.catalog","canonical":"تعداد در بسته","aliases":["units per pack","تعداد توی بسته"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0015","domain":"commerce.catalog","canonical":"وزن خالص","aliases":["net weight"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0016","domain":"commerce.catalog","canonical":"وزن ناخالص","aliases":["gross weight"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0017","domain":"commerce.catalog","canonical":"تاریخ تولید","aliases":["manufacturing date"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0018","domain":"commerce.catalog","canonical":"تاریخ انقضا","aliases":["expiry date","تاریخ مصرف"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0019","domain":"commerce.catalog","canonical":"مدت ضمانت","aliases":["warranty period","دوره گارانتی"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-catalog-0020","domain":"commerce.catalog","canonical":"تصویر کالا","aliases":["product image","عکس محصول"],"source":"original","review_status":"pending"}

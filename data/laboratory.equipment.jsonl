@@ -1,0 +1,20 @@
+{"id":"fa-laboratory-equipment-0001","domain":"laboratory.equipment","canonical":"آون آزمایشگاهی","aliases":["laboratory oven","گرمخانه آزمایشگاهی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0002","domain":"laboratory.equipment","canonical":"ترازوی دیجیتال","aliases":["digital balance","ترازوی دیجیتالی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0003","domain":"laboratory.equipment","canonical":"ترازوی تحلیلی","aliases":["analytical balance"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0004","domain":"laboratory.equipment","canonical":"دماسنج دیجیتال","aliases":["digital thermometer","ترمومتر دیجیتال"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0005","domain":"laboratory.equipment","canonical":"رطوبت‌سنج","aliases":["hygrometer"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0006","domain":"laboratory.equipment","canonical":"فشارسنج عقربه‌ای","aliases":["dial pressure gauge"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0007","domain":"laboratory.equipment","canonical":"کولیس دیجیتال","aliases":["digital caliper"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0008","domain":"laboratory.equipment","canonical":"ریزسنج","aliases":["micrometer screw gauge","میکرومتر پیچ‌دار"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0009","domain":"laboratory.equipment","canonical":"ساعت اندیکاتور","aliases":["dial indicator"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0010","domain":"laboratory.equipment","canonical":"نیروسنج","aliases":["force gauge"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0011","domain":"laboratory.equipment","canonical":"حسگر نیرو","aliases":["force sensor"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0012","domain":"laboratory.equipment","canonical":"ترانسفورماتور تفاضلی متغیر خطی","aliases":["linear variable differential transformer","LVDT","ال وی دی تی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0013","domain":"laboratory.equipment","canonical":"ثبت‌کننده داده","aliases":["data logger","دیتالاگر"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0014","domain":"laboratory.equipment","canonical":"تکان‌دهنده الک","aliases":["sieve shaker","شیکر الک"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0015","domain":"laboratory.equipment","canonical":"پیکنومتر","aliases":["pycnometer","چگالی‌سنج حجمی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0016","domain":"laboratory.equipment","canonical":"استوانه مدرج","aliases":["graduated cylinder","مزور"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0017","domain":"laboratory.equipment","canonical":"پیپت حجمی","aliases":["volumetric pipette","پیپت حباب‌دار"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0018","domain":"laboratory.equipment","canonical":"بالن ژوژه","aliases":["volumetric flask","بالن حجمی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0019","domain":"laboratory.equipment","canonical":"بوته چینی","aliases":["porcelain crucible"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-equipment-0020","domain":"laboratory.equipment","canonical":"خشکانه","aliases":["desiccator","دسیکاتور"],"source":"original","review_status":"pending"}

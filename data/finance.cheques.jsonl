@@ -1,0 +1,20 @@
+{"id":"fa-finance-cheques-0001","domain":"finance.cheques","canonical":"شماره چک","aliases":["cheque number"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0002","domain":"finance.cheques","canonical":"شناسه صیادی","aliases":["Sayad cheque identifier","کد صیادی"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0003","domain":"finance.cheques","canonical":"دسته‌چک","aliases":["cheque book","دسته چک بانکی"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0004","domain":"finance.cheques","canonical":"برگ چک","aliases":["cheque leaf"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0005","domain":"finance.cheques","canonical":"چک دریافتی","aliases":["cheque received"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0006","domain":"finance.cheques","canonical":"چک پرداختی","aliases":["cheque issued"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0007","domain":"finance.cheques","canonical":"چک مدت‌دار","aliases":["postdated cheque","چک وعده‌دار"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0008","domain":"finance.cheques","canonical":"چک برگشتی","aliases":["dishonoured cheque","چک برگشت خورده"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0009","domain":"finance.cheques","canonical":"چک وصول‌شده","aliases":["cleared cheque","چک پاس شده"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0010","domain":"finance.cheques","canonical":"چک در جریان وصول","aliases":["cheque under collection"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0011","domain":"finance.cheques","canonical":"چک تضمین‌شده بانکی","aliases":["bank guaranteed cheque"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0012","domain":"finance.cheques","canonical":"مبلغ چک","aliases":["cheque amount"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0013","domain":"finance.cheques","canonical":"مبلغ به حروف","aliases":["amount in words"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0014","domain":"finance.cheques","canonical":"مبلغ به عدد","aliases":["amount in figures"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0015","domain":"finance.cheques","canonical":"تاریخ چک","aliases":["cheque date"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0016","domain":"finance.cheques","canonical":"صادرکننده چک","aliases":["cheque issuer"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0017","domain":"finance.cheques","canonical":"ذی‌نفع چک","aliases":["cheque beneficiary"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0018","domain":"finance.cheques","canonical":"بانک محال‌علیه","aliases":["drawee bank"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0019","domain":"finance.cheques","canonical":"کد شعبه","aliases":["branch code"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-cheques-0020","domain":"finance.cheques","canonical":"گواهی عدم پرداخت","aliases":["nonpayment certificate"],"source":"original","review_status":"pending"}

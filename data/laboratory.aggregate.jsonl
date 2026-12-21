@@ -1,0 +1,20 @@
+{"id":"fa-laboratory-aggregate-0001","domain":"laboratory.aggregate","canonical":"شن درشت","aliases":["coarse gravel"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0002","domain":"laboratory.aggregate","canonical":"ماسه شسته","aliases":["washed sand"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0003","domain":"laboratory.aggregate","canonical":"ماسه شکسته","aliases":["crushed sand"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0004","domain":"laboratory.aggregate","canonical":"سنگدانه طبیعی","aliases":["natural aggregate"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0005","domain":"laboratory.aggregate","canonical":"سنگدانه بازیافتی","aliases":["recycled aggregate"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0006","domain":"laboratory.aggregate","canonical":"سنگدانه سبک","aliases":["lightweight aggregate"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0007","domain":"laboratory.aggregate","canonical":"بزرگ‌ترین اندازه اسمی سنگدانه","aliases":["nominal maximum aggregate size","حداکثر اندازه اسمی سنگدانه"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0008","domain":"laboratory.aggregate","canonical":"مدول نرمی","aliases":["fineness modulus","ضریب نرمی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0009","domain":"laboratory.aggregate","canonical":"جذب آب سنگدانه","aliases":["aggregate water absorption"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0010","domain":"laboratory.aggregate","canonical":"حالت اشباع با سطح خشک","aliases":["saturated surface dry condition","SSD","اس اس دی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0011","domain":"laboratory.aggregate","canonical":"رطوبت سطحی سنگدانه","aliases":["aggregate surface moisture"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0012","domain":"laboratory.aggregate","canonical":"وزن مخصوص ظاهری سنگدانه","aliases":["apparent specific gravity of aggregate"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0013","domain":"laboratory.aggregate","canonical":"سایش لس‌آنجلس","aliases":["Los Angeles abrasion","سایش لس آنجلس سنگدانه"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0014","domain":"laboratory.aggregate","canonical":"دستگاه لس‌آنجلس","aliases":["Los Angeles abrasion machine"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0015","domain":"laboratory.aggregate","canonical":"شاخص پولکی","aliases":["flakiness index","ضریب پولکی بودن"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0016","domain":"laboratory.aggregate","canonical":"شاخص کشیدگی","aliases":["elongation index"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0017","domain":"laboratory.aggregate","canonical":"ارزش ماسه‌ای","aliases":["sand equivalent","هم‌ارز ماسه","SE"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0018","domain":"laboratory.aggregate","canonical":"مواد ریزتر از الک شماره ۲۰۰","aliases":["material finer than No. 200 sieve","ریزدانه عبوری از الک دویست"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0019","domain":"laboratory.aggregate","canonical":"کلوخه‌های رسی","aliases":["clay lumps"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-aggregate-0020","domain":"laboratory.aggregate","canonical":"ذرات سست","aliases":["friable particles"],"source":"original","review_status":"pending"}

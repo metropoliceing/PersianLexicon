@@ -1,0 +1,20 @@
+{"id":"fa-project-procurement-0001","domain":"project.procurement","canonical":"درخواست استعلام قیمت","aliases":["request for quotation","RFQ","آر اف کیو"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0002","domain":"project.procurement","canonical":"درخواست پیشنهاد","aliases":["request for proposal","RFP","آر اف پی"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0003","domain":"project.procurement","canonical":"دعوت به مناقصه","aliases":["invitation to tender"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0004","domain":"project.procurement","canonical":"اسناد مناقصه","aliases":["tender documents"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0005","domain":"project.procurement","canonical":"مهلت ارسال پیشنهاد","aliases":["bid submission deadline"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0006","domain":"project.procurement","canonical":"جلسه بازگشایی پاکت‌ها","aliases":["bid opening session","جلسه باز کردن پاکت‌ها"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0007","domain":"project.procurement","canonical":"پاکت پیشنهاد مالی","aliases":["financial bid envelope"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0008","domain":"project.procurement","canonical":"پیشنهاد فنی","aliases":["technical proposal"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0009","domain":"project.procurement","canonical":"پیشنهاد مالی","aliases":["financial proposal"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0010","domain":"project.procurement","canonical":"ارزیابی کیفی مناقصه‌گران","aliases":["bidder qualification assessment"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0011","domain":"project.procurement","canonical":"ارزیابی فنی","aliases":["technical evaluation"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0012","domain":"project.procurement","canonical":"ارزیابی مالی","aliases":["financial evaluation"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0013","domain":"project.procurement","canonical":"جدول مقایسه قیمت‌ها","aliases":["price comparison table"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0014","domain":"project.procurement","canonical":"برنده مناقصه","aliases":["successful bidder"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0015","domain":"project.procurement","canonical":"ابلاغ برنده شدن","aliases":["notice of award"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0016","domain":"project.procurement","canonical":"فهرست تأمین‌کنندگان مجاز","aliases":["approved vendor list","AVL","ای وی ال"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0017","domain":"project.procurement","canonical":"زمان تأمین کالا","aliases":["procurement lead time","مدت تأمین کالا"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0018","domain":"project.procurement","canonical":"شرایط تحویل","aliases":["delivery terms"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0019","domain":"project.procurement","canonical":"شرایط پرداخت","aliases":["payment terms"],"source":"original","review_status":"pending"}
+{"id":"fa-project-procurement-0020","domain":"project.procurement","canonical":"حداقل مقدار سفارش","aliases":["minimum order quantity","MOQ","ام او کیو"],"source":"original","review_status":"pending"}

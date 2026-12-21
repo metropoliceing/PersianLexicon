@@ -1,0 +1,20 @@
+{"id":"fa-software-forms-0001","domain":"software.forms","canonical":"فرم ثبت اطلاعات","aliases":["data entry form","فرم ورود اطلاعات"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0002","domain":"software.forms","canonical":"فیلد اجباری","aliases":["required field","کادر الزامی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0003","domain":"software.forms","canonical":"فیلد اختیاری","aliases":["optional field","کادر اختیاری"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0004","domain":"software.forms","canonical":"فهرست کشویی","aliases":["drop-down list","لیست بازشو"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0005","domain":"software.forms","canonical":"کادر جست‌وجو","aliases":["search box","باکس جستجو"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0006","domain":"software.forms","canonical":"گزینه پیش‌فرض","aliases":["default option","گزینه دیفالت"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0007","domain":"software.forms","canonical":"کادر انتخاب","aliases":["checkbox","چک باکس"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0008","domain":"software.forms","canonical":"دکمه رادیویی","aliases":["radio button"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0009","domain":"software.forms","canonical":"انتخاب چندگانه","aliases":["multiple selection","انتخاب چندتایی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0010","domain":"software.forms","canonical":"انتخابگر تاریخ","aliases":["date picker","تقویم انتخاب تاریخ"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0011","domain":"software.forms","canonical":"اعتبارسنجی ورودی","aliases":["input validation"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0012","domain":"software.forms","canonical":"پیام خطا","aliases":["error message","پیغام خطا"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0013","domain":"software.forms","canonical":"ذخیره پیش‌نویس","aliases":["save draft","ذخیره چرک‌نویس"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0014","domain":"software.forms","canonical":"لغو تغییرات","aliases":["discard changes"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0015","domain":"software.forms","canonical":"بازیابی فرم","aliases":["restore form"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0016","domain":"software.forms","canonical":"بارگذاری پیوست","aliases":["upload attachment","آپلود فایل پیوست"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0017","domain":"software.forms","canonical":"محدودیت حجم فایل","aliases":["file size limit"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0018","domain":"software.forms","canonical":"قالب فایل","aliases":["file format","فرمت فایل"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0019","domain":"software.forms","canonical":"شماره ردیف","aliases":["row number"],"source":"original","review_status":"pending"}
+{"id":"fa-software-forms-0020","domain":"software.forms","canonical":"پیش‌نمایش چاپ","aliases":["print preview","پیش نمایش پرینت"],"source":"original","review_status":"pending"}

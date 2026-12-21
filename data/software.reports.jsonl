@@ -1,0 +1,20 @@
+{"id":"fa-software-reports-0001","domain":"software.reports","canonical":"گزارش تجمیعی","aliases":["consolidated report"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0002","domain":"software.reports","canonical":"گزارش تفصیلی","aliases":["detailed report","گزارش جزئیات"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0003","domain":"software.reports","canonical":"گزارش مقایسه‌ای","aliases":["comparative report"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0004","domain":"software.reports","canonical":"بازه زمانی","aliases":["time range","محدوده زمانی"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0005","domain":"software.reports","canonical":"تاریخ شروع","aliases":["start date","تاریخ آغاز"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0006","domain":"software.reports","canonical":"تاریخ پایان","aliases":["end date","تاریخ اتمام"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0007","domain":"software.reports","canonical":"فیلتر فعال","aliases":["active filter"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0008","domain":"software.reports","canonical":"پاک کردن فیلترها","aliases":["clear filters","حذف فیلترها"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0009","domain":"software.reports","canonical":"مرتب‌سازی صعودی","aliases":["sort ascending","مرتب کردن از کم به زیاد"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0010","domain":"software.reports","canonical":"مرتب‌سازی نزولی","aliases":["sort descending","مرتب کردن از زیاد به کم"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0011","domain":"software.reports","canonical":"گروه‌بندی سطرها","aliases":["row grouping","گروه بندی ردیف‌ها"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0012","domain":"software.reports","canonical":"جمع ستون","aliases":["column total"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0013","domain":"software.reports","canonical":"جمع کل","aliases":["grand total"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0014","domain":"software.reports","canonical":"جدول محوری","aliases":["pivot table","پیوت تیبل"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0015","domain":"software.reports","canonical":"نمودار میله‌ای","aliases":["bar chart"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0016","domain":"software.reports","canonical":"نمودار خطی","aliases":["line chart"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0017","domain":"software.reports","canonical":"نمودار دایره‌ای","aliases":["pie chart"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0018","domain":"software.reports","canonical":"خروجی اکسل","aliases":["Excel export","گرفتن خروجی اکسل"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0019","domain":"software.reports","canonical":"خروجی پی‌دی‌اف","aliases":["PDF export","گرفتن خروجی پی دی اف"],"source":"original","review_status":"pending"}
+{"id":"fa-software-reports-0020","domain":"software.reports","canonical":"شماره صفحه","aliases":["page number"],"source":"original","review_status":"pending"}

@@ -43,3 +43,24 @@ python lookup.py CBR --include-pending
 python lookup.py "سی بی آر" --domain laboratory.soil --include-pending
 python lookup.py "ای اس آر" --domain speech.recognition --include-pending
 ```
+
+## واژگان نرم‌افزار، سفارش، کارگاه و آزمایشگاه
+
+این مجموعه شامل ۲۶۰ مدخل تألیفی در ۱۳ حوزه و ۳۸۰ معادل انگلیسی، نام جایگزین و صورت گفتاری است. هر فایل در پوشهٔ `data` نام شناسهٔ حوزه را با پسوند `.jsonl` دارد. هر حوزه ۲۰ مدخل پیشنهادی دارد و همه در انتظار بازبینی تخصصی‌اند.
+
+| کاربرد | شناسهٔ حوزه |
+| --- | --- |
+| فرم، گزارش و بومی‌سازی | `software.forms`، `software.reports`، `software.localization` |
+| شناسنامهٔ کالا و تحویل سفارش | `commerce.catalog`، `commerce.delivery` |
+| چک و حقوق و دستمزد | `finance.cheques`، `finance.payroll` |
+| بنایی، نازک‌کاری و قالب‌بندی | `construction.masonry`، `construction.finishes`، `construction.formwork` |
+| سنگدانه و تجهیزات آزمایشگاه | `laboratory.aggregate`، `laboratory.equipment` |
+| تدارکات و مناقصه | `project.procurement` |
+
+برای دیدن تفاوت جست‌وجوی عمومی با جست‌وجوی محدود به فرم، دو فرمان اول را مقایسه کنید. RFQ هم در تدارکات و هم در انبار ثبت شده است. فرمان سوم همان مدخل تدارکات را از روی صورت گفتاری پیدا می‌کند.
+
+```shell
+python lookup.py RFQ --include-pending
+python lookup.py RFQ --domain project.procurement --include-pending
+python lookup.py "آر اف کیو" --domain project.procurement --include-pending
+```

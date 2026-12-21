@@ -1,0 +1,20 @@
+{"id":"fa-finance-payroll-0001","domain":"finance.payroll","canonical":"فیش حقوقی","aliases":["pay slip","فیش حقوق"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0002","domain":"finance.payroll","canonical":"لیست حقوق و دستمزد","aliases":["payroll register","لیست حقوق"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0003","domain":"finance.payroll","canonical":"حقوق پایه","aliases":["base salary"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0004","domain":"finance.payroll","canonical":"مزد روزانه","aliases":["daily wage","دستمزد روزانه"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0005","domain":"finance.payroll","canonical":"مزد ساعتی","aliases":["hourly wage","دستمزد ساعتی"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0006","domain":"finance.payroll","canonical":"روزهای کارکرد","aliases":["days worked","تعداد روز کارکرد"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0007","domain":"finance.payroll","canonical":"ساعات اضافه‌کاری","aliases":["overtime hours","ساعت اضافه کار"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0008","domain":"finance.payroll","canonical":"ساعات کسر کار","aliases":["shortfall hours","ساعت کسری کار"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0009","domain":"finance.payroll","canonical":"فوق‌العاده شب‌کاری","aliases":["night work premium"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0010","domain":"finance.payroll","canonical":"فوق‌العاده نوبت‌کاری","aliases":["shift allowance"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0011","domain":"finance.payroll","canonical":"حق مسکن","aliases":["housing allowance"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0012","domain":"finance.payroll","canonical":"حق اولاد","aliases":["child allowance"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0013","domain":"finance.payroll","canonical":"کمک‌هزینه رفت‌وآمد","aliases":["commuting allowance","حق ایاب و ذهاب"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0014","domain":"finance.payroll","canonical":"حق مأموریت","aliases":["business trip allowance","فوق‌العاده مأموریت"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0015","domain":"finance.payroll","canonical":"مساعده حقوق","aliases":["salary advance","مساعده"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0016","domain":"finance.payroll","canonical":"مالیات حقوق","aliases":["payroll income tax"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0017","domain":"finance.payroll","canonical":"حق بیمه سهم کارگر","aliases":["employee insurance contribution"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0018","domain":"finance.payroll","canonical":"حق بیمه سهم کارفرما","aliases":["employer insurance contribution"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0019","domain":"finance.payroll","canonical":"حقوق ناخالص","aliases":["gross pay"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-payroll-0020","domain":"finance.payroll","canonical":"خالص پرداختی","aliases":["net pay","حقوق خالص"],"source":"original","review_status":"pending"}

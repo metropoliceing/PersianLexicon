@@ -1,0 +1,20 @@
+{"id":"fa-commerce-delivery-0001","domain":"commerce.delivery","canonical":"نشانی تحویل","aliases":["delivery address","آدرس تحویل"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0002","domain":"commerce.delivery","canonical":"کد پستی","aliases":["postal code"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0003","domain":"commerce.delivery","canonical":"شماره پلاک ساختمان","aliases":["building number","پلاک ساختمان"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0004","domain":"commerce.delivery","canonical":"شماره واحد","aliases":["unit number"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0005","domain":"commerce.delivery","canonical":"نام گیرنده","aliases":["recipient name"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0006","domain":"commerce.delivery","canonical":"شماره تماس گیرنده","aliases":["recipient phone number"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0007","domain":"commerce.delivery","canonical":"بازه تحویل","aliases":["delivery window","بازه زمانی تحویل"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0008","domain":"commerce.delivery","canonical":"روش ارسال","aliases":["shipping method","شیوه ارسال"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0009","domain":"commerce.delivery","canonical":"ارسال فوری","aliases":["express delivery"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0010","domain":"commerce.delivery","canonical":"تحویل حضوری","aliases":["in-person pickup","دریافت حضوری"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0011","domain":"commerce.delivery","canonical":"پیک فروشگاه","aliases":["store courier"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0012","domain":"commerce.delivery","canonical":"کد رهگیری مرسوله","aliases":["shipment tracking code","کد پیگیری بسته"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0013","domain":"commerce.delivery","canonical":"شماره بارنامه","aliases":["waybill number"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0014","domain":"commerce.delivery","canonical":"تعداد بسته‌ها","aliases":["package count"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0015","domain":"commerce.delivery","canonical":"وزن مرسوله","aliases":["shipment weight"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0016","domain":"commerce.delivery","canonical":"وضعیت مرسوله","aliases":["shipment status"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0017","domain":"commerce.delivery","canonical":"تحویل به پیک","aliases":["handoff to courier"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0018","domain":"commerce.delivery","canonical":"تأیید دریافت","aliases":["receipt confirmation","تایید دریافت"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0019","domain":"commerce.delivery","canonical":"تحویل ناموفق","aliases":["failed delivery"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-delivery-0020","domain":"commerce.delivery","canonical":"برگشت به فرستنده","aliases":["return to sender","عودت به فرستنده"],"source":"original","review_status":"pending"}
