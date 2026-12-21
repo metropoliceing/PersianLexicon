@@ -1,0 +1,20 @@
+{"id":"fa-project-field-0001","domain":"project.field","canonical":"گزارش روزانه کارگاه","aliases":["daily site report","گزارش روزانه"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0002","domain":"project.field","canonical":"دفتر کارگاه","aliases":["site office"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0003","domain":"project.field","canonical":"سرپرست کارگاه","aliases":["site superintendent"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0004","domain":"project.field","canonical":"مهندس مقیم","aliases":["resident engineer"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0005","domain":"project.field","canonical":"بازدید کارگاهی","aliases":["site visit","بازدید از کارگاه"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0006","domain":"project.field","canonical":"جبهه کاری","aliases":["work front"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0007","domain":"project.field","canonical":"شیفت روز","aliases":["day shift"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0008","domain":"project.field","canonical":"شیفت شب","aliases":["night shift"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0009","domain":"project.field","canonical":"تعداد نیروی انسانی","aliases":["headcount","تعداد نیروها"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0010","domain":"project.field","canonical":"ساعت کارکرد","aliases":["operating hours"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0011","domain":"project.field","canonical":"کارکرد ماشین‌آلات","aliases":["equipment utilization"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0012","domain":"project.field","canonical":"توقف ماشین‌آلات","aliases":["equipment downtime"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0013","domain":"project.field","canonical":"ورود مصالح","aliases":["material arrival"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0014","domain":"project.field","canonical":"خروج مصالح","aliases":["material dispatch"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0015","domain":"project.field","canonical":"مصالح مصرفی","aliases":["materials consumed"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0016","domain":"project.field","canonical":"حجم عملیات روزانه","aliases":["daily work volume"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0017","domain":"project.field","canonical":"درصد پیشرفت روزانه","aliases":["daily progress percentage"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0018","domain":"project.field","canonical":"شرایط جوی","aliases":["weather conditions","وضعیت آب و هوا"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0019","domain":"project.field","canonical":"علت توقف کار","aliases":["reason for work stoppage"],"source":"original","review_status":"pending"}
+{"id":"fa-project-field-0020","domain":"project.field","canonical":"برنامه فردا","aliases":["next day's plan","برنامه روز بعد"],"source":"original","review_status":"pending"}

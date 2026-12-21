@@ -1,0 +1,100 @@
+{"id":"fa-laboratory-sample-0001","domain":"laboratory.sample","canonical":"پذیرش نمونه","aliases":["sample reception","تحویل گرفتن نمونه"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0002","domain":"laboratory.sample","canonical":"شناسه نمونه","aliases":["sample identifier","کد نمونه"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0003","domain":"laboratory.sample","canonical":"برچسب نمونه","aliases":["sample label"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0004","domain":"laboratory.sample","canonical":"محل نمونه‌برداری","aliases":["sampling location"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0005","domain":"laboratory.sample","canonical":"عمق نمونه‌برداری","aliases":["sampling depth"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0006","domain":"laboratory.sample","canonical":"زمان نمونه‌برداری","aliases":["sampling time"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0007","domain":"laboratory.sample","canonical":"ظرف نمونه","aliases":["sample container"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0008","domain":"laboratory.sample","canonical":"نمونه شاهد","aliases":["control sample"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0009","domain":"laboratory.sample","canonical":"نمونه مرکب","aliases":["composite sample"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0010","domain":"laboratory.sample","canonical":"نمونه تکراری","aliases":["duplicate sample"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0011","domain":"laboratory.sample","canonical":"نمونه دست‌خورده","aliases":["disturbed sample"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0012","domain":"laboratory.sample","canonical":"نمونه دست‌نخورده","aliases":["undisturbed sample"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0013","domain":"laboratory.sample","canonical":"جرم نمونه","aliases":["sample mass"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0014","domain":"laboratory.sample","canonical":"حجم نمونه","aliases":["sample volume"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0015","domain":"laboratory.sample","canonical":"شرایط نگهداری نمونه","aliases":["sample storage conditions"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0016","domain":"laboratory.sample","canonical":"آماده‌سازی نمونه","aliases":["sample preparation"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0017","domain":"laboratory.sample","canonical":"تقسیم نمونه","aliases":["sample splitting"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0018","domain":"laboratory.sample","canonical":"زنجیره تحویل نمونه","aliases":["chain of custody"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0019","domain":"laboratory.sample","canonical":"رد نمونه","aliases":["sample rejection"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-sample-0020","domain":"laboratory.sample","canonical":"بایگانی نمونه","aliases":["sample archiving"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0001","domain":"laboratory.measurement","canonical":"ابزار اندازه‌گیری","aliases":["measuring instrument","وسیله اندازه گیری"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0002","domain":"laboratory.measurement","canonical":"گواهی کالیبراسیون","aliases":["calibration certificate","گواهینامه کالیبراسیون"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0003","domain":"laboratory.measurement","canonical":"تاریخ کالیبراسیون","aliases":["calibration date"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0004","domain":"laboratory.measurement","canonical":"فاصله زمانی کالیبراسیون","aliases":["calibration interval","دوره کالیبراسیون"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0005","domain":"laboratory.measurement","canonical":"عدم قطعیت اندازه‌گیری","aliases":["measurement uncertainty"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0006","domain":"laboratory.measurement","canonical":"تکرارپذیری","aliases":["repeatability"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0007","domain":"laboratory.measurement","canonical":"تجدیدپذیری","aliases":["reproducibility","بازتولیدپذیری"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0008","domain":"laboratory.measurement","canonical":"حد تشخیص","aliases":["limit of detection","LOD"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0009","domain":"laboratory.measurement","canonical":"حد کمی‌سازی","aliases":["limit of quantification","LOQ"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0010","domain":"laboratory.measurement","canonical":"گستره اندازه‌گیری","aliases":["measurement range","محدوده اندازه گیری"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0011","domain":"laboratory.measurement","canonical":"تفکیک‌پذیری","aliases":["resolution","قدرت تفکیک"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0012","domain":"laboratory.measurement","canonical":"خطای اندازه‌گیری","aliases":["measurement error"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0013","domain":"laboratory.measurement","canonical":"خطای تصادفی","aliases":["random error"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0014","domain":"laboratory.measurement","canonical":"خطای سیستماتیک","aliases":["systematic error","خطای نظام‌مند"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0015","domain":"laboratory.measurement","canonical":"میانگین حسابی","aliases":["arithmetic mean"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0016","domain":"laboratory.measurement","canonical":"انحراف معیار","aliases":["standard deviation","انحراف استاندارد"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0017","domain":"laboratory.measurement","canonical":"ضریب تغییرات","aliases":["coefficient of variation","CV"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0018","domain":"laboratory.measurement","canonical":"مقدار مرجع","aliases":["reference value"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0019","domain":"laboratory.measurement","canonical":"منحنی کالیبراسیون","aliases":["calibration curve"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-measurement-0020","domain":"laboratory.measurement","canonical":"صفر کردن ترازو","aliases":["zeroing the balance"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0001","domain":"laboratory.soil","canonical":"الک آزمایشگاهی","aliases":["test sieve"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0002","domain":"laboratory.soil","canonical":"دهانه الک","aliases":["sieve opening","چشمه الک"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0003","domain":"laboratory.soil","canonical":"وزن مانده روی الک","aliases":["weight retained on sieve"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0004","domain":"laboratory.soil","canonical":"درصد عبوری","aliases":["percent passing","درصد رد شده"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0005","domain":"laboratory.soil","canonical":"منحنی دانه‌بندی","aliases":["gradation curve"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0006","domain":"laboratory.soil","canonical":"ضریب یکنواختی","aliases":["coefficient of uniformity"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0007","domain":"laboratory.soil","canonical":"ضریب انحنا","aliases":["coefficient of curvature"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0008","domain":"laboratory.soil","canonical":"حد انقباض","aliases":["shrinkage limit"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0009","domain":"laboratory.soil","canonical":"حدود اتربرگ","aliases":["Atterberg limits","حدود آتربرگ"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0010","domain":"laboratory.soil","canonical":"شاخص روانی","aliases":["liquidity index"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0011","domain":"laboratory.soil","canonical":"درصد رطوبت طبیعی","aliases":["natural moisture content"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0012","domain":"laboratory.soil","canonical":"چگالی خشک","aliases":["dry density","دانسیته خشک"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0013","domain":"laboratory.soil","canonical":"حداکثر چگالی خشک","aliases":["maximum dry density","MDD"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0014","domain":"laboratory.soil","canonical":"چگالی نسبی","aliases":["relative density"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0015","domain":"laboratory.soil","canonical":"نسبت تخلخل","aliases":["void ratio","نسبت فضای خالی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0016","domain":"laboratory.soil","canonical":"درجه اشباع","aliases":["degree of saturation"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0017","domain":"laboratory.soil","canonical":"آزمایش مخروط ماسه","aliases":["sand cone test","آزمایش سند باتل"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0018","domain":"laboratory.soil","canonical":"نسبت باربری کالیفرنیا","aliases":["California bearing ratio","CBR","سی بی آر"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0019","domain":"laboratory.soil","canonical":"آزمایش نفوذ استاندارد","aliases":["standard penetration test","SPT","اس پی تی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-soil-0020","domain":"laboratory.soil","canonical":"آزمایش نفوذ مخروط","aliases":["cone penetration test","CPT","سی پی تی"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0001","domain":"laboratory.asphalt","canonical":"طرح اختلاط آسفالت","aliases":["asphalt mix design"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0002","domain":"laboratory.asphalt","canonical":"درصد قیر بهینه","aliases":["optimum binder content","OBC"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0003","domain":"laboratory.asphalt","canonical":"درصد قیر مؤثر","aliases":["effective binder content"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0004","domain":"laboratory.asphalt","canonical":"پایداری مارشال","aliases":["Marshall stability","استقامت مارشال"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0005","domain":"laboratory.asphalt","canonical":"روانی مارشال","aliases":["Marshall flow"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0006","domain":"laboratory.asphalt","canonical":"چکش مارشال","aliases":["Marshall hammer"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0007","domain":"laboratory.asphalt","canonical":"قالب مارشال","aliases":["Marshall mold"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0008","domain":"laboratory.asphalt","canonical":"تعداد ضربات تراکم","aliases":["compaction blow count"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0009","domain":"laboratory.asphalt","canonical":"حمام آب","aliases":["water bath","بن ماری"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0010","domain":"laboratory.asphalt","canonical":"دمای اختلاط","aliases":["mixing temperature"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0011","domain":"laboratory.asphalt","canonical":"دمای تراکم","aliases":["compaction temperature"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0012","domain":"laboratory.asphalt","canonical":"درجه نفوذ قیر","aliases":["bitumen penetration"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0013","domain":"laboratory.asphalt","canonical":"نقطه نرمی قیر","aliases":["bitumen softening point"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0014","domain":"laboratory.asphalt","canonical":"کشش‌پذیری قیر","aliases":["bitumen ductility","انگمی قیر"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0015","domain":"laboratory.asphalt","canonical":"استخراج قیر","aliases":["binder extraction"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0016","domain":"laboratory.asphalt","canonical":"کوره احتراق","aliases":["ignition furnace"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0017","domain":"laboratory.asphalt","canonical":"حداکثر وزن مخصوص نظری","aliases":["theoretical maximum specific gravity","Gmm"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0018","domain":"laboratory.asphalt","canonical":"وزن مخصوص حجمی مخلوط","aliases":["bulk specific gravity of mix","Gmb"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0019","domain":"laboratory.asphalt","canonical":"مقاومت کششی غیرمستقیم","aliases":["indirect tensile strength","ITS"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-asphalt-0020","domain":"laboratory.asphalt","canonical":"نسبت مقاومت کششی","aliases":["tensile strength ratio","TSR"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0001","domain":"laboratory.concrete","canonical":"طرح اختلاط بتن","aliases":["concrete mix design"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0002","domain":"laboratory.concrete","canonical":"بتن تازه","aliases":["fresh concrete"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0003","domain":"laboratory.concrete","canonical":"بتن سخت‌شده","aliases":["hardened concrete"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0004","domain":"laboratory.concrete","canonical":"دمای بتن","aliases":["concrete temperature"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0005","domain":"laboratory.concrete","canonical":"مخروط اسلامپ","aliases":["slump cone"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0006","domain":"laboratory.concrete","canonical":"میله تراکم","aliases":["tamping rod"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0007","domain":"laboratory.concrete","canonical":"میز لرزان","aliases":["vibrating table","میز ویبره"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0008","domain":"laboratory.concrete","canonical":"قالب مکعبی","aliases":["cube mold"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0009","domain":"laboratory.concrete","canonical":"قالب استوانه‌ای","aliases":["cylinder mold"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0010","domain":"laboratory.concrete","canonical":"نمونه مکعبی","aliases":["cube specimen"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0011","domain":"laboratory.concrete","canonical":"نمونه استوانه‌ای","aliases":["cylindrical specimen"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0012","domain":"laboratory.concrete","canonical":"حوضچه عمل‌آوری","aliases":["curing tank"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0013","domain":"laboratory.concrete","canonical":"سن آزمونه","aliases":["specimen age","سن نمونه"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0014","domain":"laboratory.concrete","canonical":"سطح بارگذاری","aliases":["loaded area"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0015","domain":"laboratory.concrete","canonical":"نرخ بارگذاری","aliases":["loading rate"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0016","domain":"laboratory.concrete","canonical":"بار گسیختگی","aliases":["failure load","بار شکست"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0017","domain":"laboratory.concrete","canonical":"دستگاه آزمون فشار","aliases":["compression testing machine","جک بتن‌شکن"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0018","domain":"laboratory.concrete","canonical":"مقاومت خمشی","aliases":["flexural strength"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0019","domain":"laboratory.concrete","canonical":"جذب آب بتن","aliases":["concrete water absorption"],"source":"original","review_status":"pending"}
+{"id":"fa-laboratory-concrete-0020","domain":"laboratory.concrete","canonical":"چکش بازتاب","aliases":["rebound hammer","چکش اشمیت"],"source":"original","review_status":"pending"}

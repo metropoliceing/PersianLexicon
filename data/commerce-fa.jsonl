@@ -1,0 +1,40 @@
+{"id":"fa-commerce-retail-0001","domain":"commerce.retail","canonical":"پایانه فروش","aliases":["point of sale","POS","پوز"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0002","domain":"commerce.retail","canonical":"صندوق فروشگاهی","aliases":["cash register"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0003","domain":"commerce.retail","canonical":"صندوقدار","aliases":["cashier","صندوق‌دار"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0004","domain":"commerce.retail","canonical":"سبد خرید","aliases":["shopping cart"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0005","domain":"commerce.retail","canonical":"رسید خرید","aliases":["purchase receipt"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0006","domain":"commerce.retail","canonical":"بارکدخوان","aliases":["barcode scanner","بارکد خوان"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0007","domain":"commerce.retail","canonical":"برچسب قیمت","aliases":["price tag"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0008","domain":"commerce.retail","canonical":"قیمت مصرف‌کننده","aliases":["consumer price"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0009","domain":"commerce.retail","canonical":"قیمت عمده‌فروشی","aliases":["wholesale price"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0010","domain":"commerce.retail","canonical":"قیمت خرده‌فروشی","aliases":["retail price"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0011","domain":"commerce.retail","canonical":"قیمت واحد","aliases":["unit price","فی واحد"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0012","domain":"commerce.retail","canonical":"تخفیف نقدی","aliases":["cash discount"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0013","domain":"commerce.retail","canonical":"کد تخفیف","aliases":["discount code"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0014","domain":"commerce.retail","canonical":"کارت هدیه","aliases":["gift card"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0015","domain":"commerce.retail","canonical":"امتیاز وفاداری","aliases":["loyalty points"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0016","domain":"commerce.retail","canonical":"مرجوعی فروش","aliases":["sales return","برگشت از فروش"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0017","domain":"commerce.retail","canonical":"تعویض کالا","aliases":["product exchange"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0018","domain":"commerce.retail","canonical":"جمع سبد خرید","aliases":["cart total"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0019","domain":"commerce.retail","canonical":"مبلغ قابل پرداخت","aliases":["amount due"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-retail-0020","domain":"commerce.retail","canonical":"بستن صندوق","aliases":["cash register closing","بستن حساب صندوق"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0001","domain":"commerce.dining","canonical":"رزرو میز","aliases":["table reservation"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0002","domain":"commerce.dining","canonical":"شماره میز","aliases":["table number"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0003","domain":"commerce.dining","canonical":"تعداد مهمانان","aliases":["guest count","تعداد نفرات"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0004","domain":"commerce.dining","canonical":"سفارش حضوری","aliases":["in-person order"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0005","domain":"commerce.dining","canonical":"سفارش تلفنی","aliases":["phone order"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0006","domain":"commerce.dining","canonical":"سفارش اینترنتی","aliases":["online order","سفارش آنلاین"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0007","domain":"commerce.dining","canonical":"ارسال به آشپزخانه","aliases":["send to kitchen"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0008","domain":"commerce.dining","canonical":"رسید آشپزخانه","aliases":["kitchen ticket","فیش آشپزخانه"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0009","domain":"commerce.dining","canonical":"پیش‌غذا","aliases":["appetizer"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0010","domain":"commerce.dining","canonical":"غذای اصلی","aliases":["main course"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0011","domain":"commerce.dining","canonical":"غذای روز","aliases":["dish of the day"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0012","domain":"commerce.dining","canonical":"مخلفات","aliases":["side dishes"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0013","domain":"commerce.dining","canonical":"فهرست غذا","aliases":["menu","منو"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0014","domain":"commerce.dining","canonical":"وعده غذایی","aliases":["meal"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0015","domain":"commerce.dining","canonical":"هزینه بسته‌بندی","aliases":["packaging fee"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0016","domain":"commerce.dining","canonical":"هزینه ارسال","aliases":["delivery fee","کرایه ارسال"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0017","domain":"commerce.dining","canonical":"حق سرویس","aliases":["service charge"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0018","domain":"commerce.dining","canonical":"تقسیم صورتحساب","aliases":["split bill","دنگی حساب کردن"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0019","domain":"commerce.dining","canonical":"لغو سفارش","aliases":["cancel order","کنسل کردن سفارش"],"source":"original","review_status":"pending"}
+{"id":"fa-commerce-dining-0020","domain":"commerce.dining","canonical":"زمان آماده‌سازی","aliases":["preparation time"],"source":"original","review_status":"pending"}

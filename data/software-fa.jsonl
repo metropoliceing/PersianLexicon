@@ -1,0 +1,20 @@
+{"id":"fa-software-remote-0001","domain":"software.remote","canonical":"میزکار از راه دور","aliases":["remote desktop","ریموت دسکتاپ"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0002","domain":"software.remote","canonical":"اشتراک‌گذاری صفحه","aliases":["screen sharing","اشتراک صفحه","شیر کردن صفحه"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0003","domain":"software.remote","canonical":"کنترل از راه دور","aliases":["remote control","کنترل راه دور"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0004","domain":"software.remote","canonical":"نشست راه دور","aliases":["remote session","جلسه راه دور"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0005","domain":"software.remote","canonical":"دستگاه میزبان","aliases":["host device"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0006","domain":"software.remote","canonical":"دستگاه مورد اعتماد","aliases":["trusted device","دستگاه قابل اعتماد"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0007","domain":"software.remote","canonical":"درخواست اتصال","aliases":["connection request"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0008","domain":"software.remote","canonical":"تأیید اتصال","aliases":["approve connection","تایید اتصال"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0009","domain":"software.remote","canonical":"رد اتصال","aliases":["reject connection"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0010","domain":"software.remote","canonical":"قطع اتصال","aliases":["disconnect","قطع ارتباط"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0011","domain":"software.remote","canonical":"اتصال مجدد","aliases":["reconnect","اتصال دوباره"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0012","domain":"software.remote","canonical":"فقط مشاهده","aliases":["view only","فقط نمایش"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0013","domain":"software.remote","canonical":"کنترل ماوس","aliases":["mouse control","کنترل موس"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0014","domain":"software.remote","canonical":"ورودی صفحه‌کلید","aliases":["keyboard input","ورودی کیبورد"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0015","domain":"software.remote","canonical":"انتقال فایل","aliases":["file transfer","انتقال پرونده"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0016","domain":"software.remote","canonical":"همگام‌سازی کلیپ‌بورد","aliases":["clipboard synchronization"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0017","domain":"software.remote","canonical":"تمام‌صفحه","aliases":["full screen","فول اسکرین"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0018","domain":"software.remote","canonical":"نرخ فریم","aliases":["frame rate","نرخ قاب"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0019","domain":"software.remote","canonical":"وضوح تصویر","aliases":["screen resolution","رزولوشن تصویر"],"source":"original","review_status":"pending"}
+{"id":"fa-software-remote-0020","domain":"software.remote","canonical":"توقف اشتراک‌گذاری","aliases":["stop sharing","توقف اشتراک"],"source":"original","review_status":"pending"}

@@ -1,0 +1,20 @@
+{"id":"fa-finance-billing-0001","domain":"finance.billing","canonical":"صورتحساب الکترونیکی","aliases":["electronic invoice","صورت‌حساب الکترونیکی"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0002","domain":"finance.billing","canonical":"شماره صورتحساب","aliases":["invoice number","شماره فاکتور"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0003","domain":"finance.billing","canonical":"تاریخ صدور","aliases":["issue date"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0004","domain":"finance.billing","canonical":"تاریخ سررسید","aliases":["due date","موعد پرداخت"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0005","domain":"finance.billing","canonical":"شناسه پرداخت","aliases":["payment identifier"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0006","domain":"finance.billing","canonical":"شناسه قبض","aliases":["bill identifier"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0007","domain":"finance.billing","canonical":"شماره پیگیری","aliases":["tracking number","کد پیگیری"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0008","domain":"finance.billing","canonical":"شماره مرجع تراکنش","aliases":["transaction reference number"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0009","domain":"finance.billing","canonical":"پرداخت نقدی","aliases":["cash payment"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0010","domain":"finance.billing","canonical":"پرداخت کارتی","aliases":["card payment"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0011","domain":"finance.billing","canonical":"پرداخت اقساطی","aliases":["installment payment"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0012","domain":"finance.billing","canonical":"پرداخت ترکیبی","aliases":["split payment"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0013","domain":"finance.billing","canonical":"پرداخت ناموفق","aliases":["failed payment"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0014","domain":"finance.billing","canonical":"پرداخت معلق","aliases":["pending payment"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0015","domain":"finance.billing","canonical":"بازپرداخت وجه","aliases":["refund","استرداد وجه"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0016","domain":"finance.billing","canonical":"مانده قابل پرداخت","aliases":["outstanding balance"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0017","domain":"finance.billing","canonical":"جمع قبل از مالیات","aliases":["subtotal before tax"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0018","domain":"finance.billing","canonical":"مبلغ مالیات","aliases":["tax amount"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0019","domain":"finance.billing","canonical":"مبلغ تخفیف","aliases":["discount amount"],"source":"original","review_status":"pending"}
+{"id":"fa-finance-billing-0020","domain":"finance.billing","canonical":"مبلغ نهایی","aliases":["final amount"],"source":"original","review_status":"pending"}

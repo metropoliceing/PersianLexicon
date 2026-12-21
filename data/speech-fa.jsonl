@@ -1,0 +1,40 @@
+{"id":"fa-speech-recognition-0001","domain":"speech.recognition","canonical":"بازشناسی گفتار","aliases":["speech recognition","تشخیص گفتار"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0002","domain":"speech.recognition","canonical":"بازشناسی خودکار گفتار","aliases":["automatic speech recognition","ASR","ای اس آر"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0003","domain":"speech.recognition","canonical":"تبدیل گفتار به متن","aliases":["speech to text","STT","اس تی تی"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0004","domain":"speech.recognition","canonical":"تبدیل متن به گفتار","aliases":["text to speech","TTS","تی تی اس"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0005","domain":"speech.recognition","canonical":"تشخیص فعالیت گفتاری","aliases":["voice activity detection","VAD","وی ای دی"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0006","domain":"speech.recognition","canonical":"تفکیک گویندگان","aliases":["speaker diarization","جداسازی گوینده‌ها"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0007","domain":"speech.recognition","canonical":"مدل آکوستیکی","aliases":["acoustic model","مدل صوتی"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0008","domain":"speech.recognition","canonical":"مدل زبانی","aliases":["language model","مدل زبان"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0009","domain":"speech.recognition","canonical":"رونویسی گفتار","aliases":["speech transcription","پیاده‌سازی گفتار"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0010","domain":"speech.recognition","canonical":"متن مرجع","aliases":["reference transcript","رونوشت مرجع"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0011","domain":"speech.recognition","canonical":"نرخ خطای واژه","aliases":["word error rate","WER","نرخ خطای کلمه"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0012","domain":"speech.recognition","canonical":"نرخ خطای نویسه","aliases":["character error rate","CER","نرخ خطای کاراکتر"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0013","domain":"speech.recognition","canonical":"واژه خارج از واژگان","aliases":["out of vocabulary","OOV"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0014","domain":"speech.recognition","canonical":"امتیاز اطمینان","aliases":["confidence score"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0015","domain":"speech.recognition","canonical":"مرزبندی واژه","aliases":["word segmentation"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0016","domain":"speech.recognition","canonical":"زمان‌مهر واژه","aliases":["word timestamp","برچسب زمانی واژه"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0017","domain":"speech.recognition","canonical":"نشانه‌گذاری خودکار","aliases":["automatic punctuation"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0018","domain":"speech.recognition","canonical":"تشخیص زبان","aliases":["language identification"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0019","domain":"speech.recognition","canonical":"گفتار پیوسته","aliases":["continuous speech"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-recognition-0020","domain":"speech.recognition","canonical":"گفتار هم‌پوشان","aliases":["overlapping speech","گفتار همپوشان"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0001","domain":"speech.audio","canonical":"نرخ نمونه‌برداری","aliases":["sample rate","sampling rate"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0002","domain":"speech.audio","canonical":"عمق بیت","aliases":["bit depth"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0003","domain":"speech.audio","canonical":"کانال صوتی","aliases":["audio channel"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0004","domain":"speech.audio","canonical":"صدای تک‌کاناله","aliases":["mono audio","صدای مونو"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0005","domain":"speech.audio","canonical":"صدای دوکاناله","aliases":["dual-channel audio"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0006","domain":"speech.audio","canonical":"شکل موج","aliases":["waveform"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0007","domain":"speech.audio","canonical":"طیف‌نگاشت","aliases":["spectrogram","اسپکتروگرام"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0008","domain":"speech.audio","canonical":"نسبت سیگنال به نویز","aliases":["signal to noise ratio","SNR","اس ان آر"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0009","domain":"speech.audio","canonical":"نویز پس‌زمینه","aliases":["background noise","صدای زمینه"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0010","domain":"speech.audio","canonical":"کاهش نویز","aliases":["noise reduction","نویزگیری"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0011","domain":"speech.audio","canonical":"حذف پژواک","aliases":["echo cancellation","حذف اکو"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0012","domain":"speech.audio","canonical":"بازنمونه‌برداری","aliases":["resampling","نمونه‌برداری مجدد"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0013","domain":"speech.audio","canonical":"قاب صوتی","aliases":["audio frame","فریم صوتی"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0014","domain":"speech.audio","canonical":"برش دامنه","aliases":["clipping","کلیپینگ"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0015","domain":"speech.audio","canonical":"بافر صوتی","aliases":["audio buffer"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0016","domain":"speech.audio","canonical":"طول سکوت","aliases":["silence duration","مدت سکوت"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0017","domain":"speech.audio","canonical":"آستانه سکوت","aliases":["silence threshold"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0018","domain":"speech.audio","canonical":"ضبط صدا","aliases":["audio recording"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0019","domain":"speech.audio","canonical":"پخش صدا","aliases":["audio playback"],"source":"original","review_status":"pending"}
+{"id":"fa-speech-audio-0020","domain":"speech.audio","canonical":"دستگاه ورودی صدا","aliases":["audio input device","ورودی صوتی"],"source":"original","review_status":"pending"}

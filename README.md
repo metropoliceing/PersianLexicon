@@ -23,3 +23,23 @@ python -m unittest discover -s tests -v
 ```
 
 در حالت عادی فقط مدخل‌های تأییدشده نمایش داده می‌شوند. در حالت ارزیابی، معادل‌ها و اختصارهای پیشنهادی را پیش از استفاده با متخصص همان حوزه بررسی کنید.
+
+## بسته‌های فارسی برای گفتار، نرم‌افزار، تجارت و آزمایشگاه
+
+در شش فایل با پسوند `-fa.jsonl`، ۲۴۰ مدخل تألیفی و ۳۵۴ نام جایگزین، اختصار و صورت گفتاری پیشنهاد شده است. هر حوزه در این نوبت ۲۰ مدخل دارد. تمام این مدخل‌ها در انتظار بازبینی‌اند و در حالت عادی به موتور گفتار داده نمی‌شوند.
+
+| موضوع | شناسه‌های حوزه |
+| --- | --- |
+| گفتار و صدا | `speech.recognition`، `speech.audio` |
+| کنترل از راه دور | `software.remote` |
+| فروش، رستوران و صورتحساب | `commerce.retail`، `commerce.dining`، `finance.billing` |
+| آزمایشگاه | `laboratory.sample`، `laboratory.measurement`، `laboratory.soil`، `laboratory.asphalt`، `laboratory.concrete` |
+| گزارش کارگاه | `project.field` |
+
+برای نمونه، CBR هم در عملیات خاکی و هم در آزمایشگاه خاک آمده است. اگر حوزه مشخص نیست، نتیجه‌های هر دو حوزه را برای انتخاب به کاربر نشان دهید.
+
+```shell
+python lookup.py CBR --include-pending
+python lookup.py "سی بی آر" --domain laboratory.soil --include-pending
+python lookup.py "ای اس آر" --domain speech.recognition --include-pending
+```
